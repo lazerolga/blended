@@ -3,57 +3,216 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
     <title>YachtJet</title>
   </head>
   <body>
     <header class="header">
-      <a href="./index.html">yachtjet</a>
-      <nav>
-        <ul class="navigation">
-          <li class="navigation-item">
-            <a href="" class="navigation-link">About</a>
+      <div class="container">
+        <a href="./index.html">yachtjet</a>
+        <nav>
+          <ul class="navigation">
+            <li class="navigation-item">
+              <a href="" class="navigation-link">About</a>
+            </li>
+            <li class="navigation-item">
+              <a href="" class="navigation-link">Yachts</a>
+            </li>
+            <li class="navigation-item">
+              <a href="" class="navigation-link">Reviews</a>
+            </li>
+          </ul>
+        </nav>
+        <ul class="social">
+          <li class="social-item">
+            <a href="" class="social-link">In</a>
+            <img src="./images/In.png" alt="" />In
           </li>
-          <li class="navigation-item">
-            <a href="" class="navigation-link">Yachts</a>
+          <li class="social-item">
+            <a href="" class="social-link">YT</a>
+            <img src="./images/YT.png" alt="" />YT
           </li>
-          <li class="navigation-item">
-            <a href="" class="navigation-link">Reviews</a>
+          <li class="social-item">
+            <a href="" class="social-link">FB</a>
+            <img src="./images/Fb.png" alt="" />
           </li>
         </ul>
-      </nav>
-      <ul class="social">
-        <li class="social-item"><a href="" class="social-link">In</a></li>
-        <li class="social-item"><a href="" class="social-link">YT</a></li>
-        <li class="social-item"><a href="" class="social-link">FB</a></li>
-      </ul>
+      </div>
     </header>
     <main>
       <section class="hero">
-        <h1 class="hero-title">
-          Explore the High Seas with Our Luxury Yacht Rentals
-        </h1>
-        <p class="hero-text">
-          Experience the freedom and luxury of yachting on the open seas. Choose
-          from our top-of-the-line yachts and embark on an unforgettable journey
-          surrounded by breathtaking views and state-of-the-art amenities.
-        </p>
-        <a href="#" class="hero-link">Yacht rental</a>
+        <div class="container-hero">
+          <h1 class="hero-title">
+            Explore the High Seas with Our Luxury Yacht Rentals
+          </h1>
+          <p class="hero-text">
+            Experience the freedom and luxury of yachting on the open seas.
+            Choose from our top-of-the-line yachts and embark on an
+            unforgettable journey surrounded by breathtaking views and
+            state-of-the-art amenities.
+          </p>
+          <a href="#" class="hero-link">Yacht rental</a>
+        </div>
       </section>
-      <section>
-        <h2>YachtJet fleet is here to take you on the ultimate adventure</h2>
-        <h3>
-          From spacious decks to state-of-the-art technology, our yachts are
-          designed to provide the perfect blend of luxury and functionality.
-        </h3>
-        <p>
-          Take a look at our selection below and choose the yacht that matches
-          your needs and preferences.No matter which yacht you choose, our
-          experienced crew will ensure that your journey is smooth and
-          enjoyable. Book now and get ready for an unforgettable adventure on
-          the high seas.
-        </p>
-        <img src="./images/Photo.png" alt="Yacht" width="1340" height="470" />
+      <section class="about">
+        <div class="container">
+          <div>
+            <div class="about-content">
+          <h2 class="section-title">
+            YachtJet fleet is here to take you on the ultimate adventure
+          </h2>
+          <div class="about-info">
+          <h3>
+            From spacious decks to state-of-the-art technology, our yachts are
+            designed to provide the perfect blend of luxury and functionality.
+          </h3>
+          <p>
+            Take a look at our selection below and choose the yacht that matches
+            your needs and preferences.No matter which yacht you choose, our
+            experienced crew will ensure that your journey is smooth and
+            enjoyable. Book now and get ready for an unforgettable adventure on
+            the high seas.
+          </p>
+          </div>
+          </div>
+          <img src="./images/Photo.png" alt="Yacht" width="1340" height="470" />
+        </div>
       </section>
+      <section class="catalog-section">
+  <div class="container">
+    <h2 class="catalog-title">
+      Choose your dream yacht and sail away into the sunset
+    </h2>
+
+    <ul class="catalog">
+      <li class="catalog-item">
+        <img
+          class="catalog-img"
+          src="./images/yaht-1.jpg"
+          alt="Arrow yacht"
+        />
+
+        <div class="catalog-tumb">
+          <h3 class="catalog-text">
+            Arrow
+            <span class="catalog-title-part">LUXURY YAHTS</span>
+          </h3>
+
+          <ul class="catalog-details">
+            <li class="catalog-details-item">
+              LENGTH
+              <span class="catalog-details-value">48m (155ft)</span>
+            </li>
+            <li class="catalog-details-item">
+              BUILDER
+              <span class="catalog-details-value">Admiral</span>
+            </li>
+            <li class="catalog-details-item">
+              BUILT
+              <span class="catalog-details-value">2021</span>
+            </li>
+            <li class="catalog-details-item">
+              GUESTS
+              <span class="catalog-details-value">11 in 5 cabins</span>
+            </li>
+            <li class="catalog-details-item">
+              PRICE
+              <span class="catalog-details-value">€33,500,000</span>
+            </li>
+          </ul>
+        </div>
+      </li>
+
+      <li class="catalog-item">
+        <img
+          class="catalog-img"
+          src="./images/yaht-2.jpg"
+          alt="BENETTI OASIS 40M BO122"
+        />
+
+        <div class="catalog-tumb">
+          <h3 class="catalog-text">
+            BENETTI OASIS 40M B...
+            <span class="catalog-title-part">LUXURY YAHTS</span>
+          </h3>
+
+          <ul class="catalog-details">
+            <li class="catalog-details-item">
+              LENGTH
+              <span class="catalog-details-value">41m (133ft)</span>
+            </li>
+            <li class="catalog-details-item">
+              SHIPYARD
+              <span class="catalog-details-value">Benetti</span>
+            </li>
+            <li class="catalog-details-item">
+              BUILT
+              <span class="catalog-details-value">2025</span>
+            </li>
+            <li class="catalog-details-item">
+              GUESTS
+              <span class="catalog-details-value">10 in 5 cabins</span>
+            </li>
+            <li class="catalog-details-item">
+              PRICE
+              <span class="catalog-details-value">€23,210,000</span>
+            </li>
+          </ul>
+        </div>
+      </li>
+
+      <li class="catalog-item">
+        <img
+          class="catalog-img"
+          src="./images/yaht-3.jpg"
+          alt="BELLE ANNA"
+        />
+
+        <div class="catalog-tumb">
+          <h3 class="catalog-text">
+            BELLE ANNA
+            <span class="catalog-title-part">LUXURY YAHTS</span>
+          </h3>
+
+          <ul class="catalog-details">
+            <li class="catalog-details-item">
+              LENGTH
+              <span class="catalog-details-value">50m (155ft)</span>
+            </li>
+            <li class="catalog-details-item">
+              SHIPYARD
+              <span class="catalog-details-value">ISA</span>
+            </li>
+            <li class="catalog-details-item">
+              BUILT
+              <span class="catalog-details-value">2012</span>
+            </li>
+            <li class="catalog-details-item">
+              GUESTS
+              <span class="catalog-details-value">12 in 6 cabins</span>
+            </li>
+            <li class="catalog-details-item">
+              PRICE
+              <span class="catalog-details-value">€21,000,000</span>
+            </li>
+          </ul>
+        </div>
+      </li>
+    </ul>
+
+    <a class="catalog-btn" href="#">Yacht rental</a>
+  </div>
+</section>
     </main>
   </body>
 </html>
